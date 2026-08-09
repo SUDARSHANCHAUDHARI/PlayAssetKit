@@ -11,6 +11,13 @@
 
 Generates Google Play Store listing assets from one source image: hi-res icon   512 x 512  (icon-512.png) feature graphic 1024 x 500 (feature-1024x500.png) — source centred on a background Requires Pillow.
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="PlayAssetKit screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
