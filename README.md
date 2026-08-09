@@ -11,6 +11,15 @@
 
 Generates Google Play Store listing assets from one source image: hi-res icon   512 x 512  (icon-512.png) feature graphic 1024 x 500 (feature-1024x500.png) — source centred on a background Requires Pillow.
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/PlayAssetKit.git
+cd PlayAssetKit
+```
+
 ## Usage
 
 ```bash
@@ -21,6 +30,10 @@ python3 play_asset_kit.py --about
 ## Requirements
 
 - Pillow — `python3 -m pip install --user Pillow`
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
