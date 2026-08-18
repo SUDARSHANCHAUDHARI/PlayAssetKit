@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-Generates Google Play Store listing assets from one source image: hi-res icon   512 x 512  (icon-512.png) feature graphic 1024 x 500 (feature-1024x500.png) — source centred on a background Requires Pillow.
+Generates Google Play listing assets from one source image — a 512×512 hi-res icon and a 1024×500 feature graphic. Requires Pillow.
 
 ## Screenshot
 
