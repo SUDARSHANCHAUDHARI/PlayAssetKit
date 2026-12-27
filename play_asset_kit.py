@@ -16,7 +16,7 @@ import argparse
 from pathlib import Path
 
 ABOUT = ("\n  PlayAssetKit v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 def hex_rgb(s: str):
